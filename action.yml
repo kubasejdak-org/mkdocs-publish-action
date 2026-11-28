@@ -10,6 +10,7 @@ runs:
         git config --global --add safe.directory '*'
         git config user.name github-actions[bot]
         git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+
     - name: deploy website
       shell: bash
       run: mkdocs gh-deploy --force
